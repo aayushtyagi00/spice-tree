@@ -9,6 +9,7 @@
 [![Firebase](https://img.shields.io/badge/Firebase_Auth_%26_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![Dietary](https://img.shields.io/badge/Diet-100%25_Pure_Veg_%26_Jain-2d6a4f?style=for-the-badge)](https://spicetree-restaurant.web.app/menu)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 <p align="center">
   <strong>A modern, enterprise-grade online ordering, real-time kitchen tracking, and restaurant dispatch platform for Spice Tree (G.T. Road, Phagwara, Punjab).</strong>
